@@ -5,7 +5,7 @@ Basketry is the pluggable, service-oriented code-generation pipeline for any lan
 ## Articles
 
 * [Introducing Basketry](https://github.com/basketry/basketry/wiki/Introducing-Basketry)
-* [Getting started with Basketry](https://github.com/basketry/basketry/wiki/Introducing-started-with-Basketry)
+* [Getting started with Basketry](https://github.com/basketry/basketry/wiki/Getting-started-with-Basketry)
 
 ## Tools
 
