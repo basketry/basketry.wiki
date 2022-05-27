@@ -61,7 +61,7 @@ Basketry Generators address this by generating code directly from the plans. Ser
 
 ![1_ElVBitJnNGQ4aPkUa3uVtw](https://user-images.githubusercontent.com/4925067/170786130-d14fa962-afd3-4575-86df-57aa4a3805ad.png)
 
-Maintaining Services
+## Maintaining Services
 
 Basketry Rules address a key part of API governance: how do you safely evolve both the API and the design guidelines that drive them?
 Rules for parameter names, URI patterns, and pagination requirements can help to prevent developers from building themselves into a corner. But more importantly, they ensure design consistency over the lifetime of a service. Code "ages" and maintainers come and go. Without guardrails, these changes manifest themselves in various, sometimes conflicting, design patterns.
