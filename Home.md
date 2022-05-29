@@ -7,6 +7,10 @@ Basketry is the pluggable, service-oriented code-generation pipeline for any lan
 * [Introducing Basketry](https://github.com/basketry/basketry/wiki/Introducing-Basketry)
 * [Getting started with Basketry](https://github.com/basketry/basketry/wiki/Getting-started-with-Basketry)
 
+## Documentation
+
+* [Rule Helpers](https://github.com/basketry/basketry/wiki/Rule-Helpers)
+
 ## Tools
 
 * [Visual Studio Code extension](https://marketplace.visualstudio.com/items?itemName=stevekonves.basketry-vscode)
