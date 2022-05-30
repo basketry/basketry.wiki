@@ -167,4 +167,4 @@ The JSON schema for the config files is provided:
 const schema = require('basketry/lib/config-schema.json');
 ```
 
-For users of VSCode, the Basketry VSCode extension will automatically apply this schema to config files in your project and gives immediate feedback if you have a syntax error in your config.
+For users of VSCode, the [Basketry VSCode extension](https://marketplace.visualstudio.com/items?itemName=stevekonves.basketry-vscode) will automatically apply this schema to config files in your project and gives immediate feedback if you have a syntax error in your config.
