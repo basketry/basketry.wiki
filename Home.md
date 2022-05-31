@@ -13,6 +13,31 @@ Basketry is the pluggable, service-oriented code-generation pipeline for any lan
 * [Config Files](https://github.com/basketry/basketry/wiki/Config-Files)
 * [Rule Helpers](https://github.com/basketry/basketry/wiki/Rule-Helpers)
 
+## Components
+
+### Parsers
+
+| Component | Version | Description |
+| --- | --- | --- |
+| [`@basketry/swagger-2`](https://github.com/basketry/swagger-2) | [![master](https://img.shields.io/npm/v/@basketry/swagger-2)](https://www.npmjs.com/package/@basketry/swagger-2) | Parser for [Swagger/OpenAPI](https://swagger.io/specification/v2/) 2 docs. |
+
+### Rules
+
+| Component | Version | Description |
+| --- | --- | --- |
+| [`@basketry/rules`](https://github.com/basketry/rules) | [![master](https://img.shields.io/npm/v/@basketry/rules)](https://www.npmjs.com/package/@basketry/rules) | Common rules for building pipelines. |
+
+### Generators
+
+### Typescript
+
+| Component | Version | Description |
+| --- | --- | --- |
+| [`@basketry/typescript`](https://github.com/basketry/typescript) | [![master](https://img.shields.io/npm/v/@basketry/typescript)](https://www.npmjs.com/package/@basketry/typescript) | Generate interfaces, types, and enums in Typescript |
+| [`@basketry/typescript-validators`](https://github.com/basketry/typescript-validators) | [![master](https://img.shields.io/npm/v/@basketry/typescript-validators)](https://www.npmjs.com/package/@basketry/typescript-validators) | Generate validation methods |
+| [`@basketry/typescript-auth`](https://github.com/basketry/typescript-auth) | [![master](https://img.shields.io/npm/v/@basketry/typescript-auth)](https://www.npmjs.com/package/@basketry/typescript-auth) | Generated code to enforce security defintions |
+| [`@basketry/typescript-express`](https://github.com/basketry/typescript-express) | [![master](https://img.shields.io/npm/v/@basketry/typescript-express)](https://www.npmjs.com/package/@basketry/typescript-express) | Generate routers for Express JS servers |
+
 ## Tools
 
 * [Visual Studio Code extension](https://marketplace.visualstudio.com/items?itemName=stevekonves.basketry-vscode)
