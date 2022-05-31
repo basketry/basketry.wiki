@@ -29,14 +29,22 @@ Basketry is the pluggable, service-oriented code-generation pipeline for any lan
 
 ### Generators
 
-### Typescript
+#### Typescript
 
 | Component | Version | Description |
 | --- | --- | --- |
-| [`@basketry/typescript`](https://github.com/basketry/typescript) | [![master](https://img.shields.io/npm/v/@basketry/typescript)](https://www.npmjs.com/package/@basketry/typescript) | Generate interfaces, types, and enums in Typescript |
-| [`@basketry/typescript-validators`](https://github.com/basketry/typescript-validators) | [![master](https://img.shields.io/npm/v/@basketry/typescript-validators)](https://www.npmjs.com/package/@basketry/typescript-validators) | Generate validation methods |
-| [`@basketry/typescript-auth`](https://github.com/basketry/typescript-auth) | [![master](https://img.shields.io/npm/v/@basketry/typescript-auth)](https://www.npmjs.com/package/@basketry/typescript-auth) | Generated code to enforce security defintions |
-| [`@basketry/typescript-express`](https://github.com/basketry/typescript-express) | [![master](https://img.shields.io/npm/v/@basketry/typescript-express)](https://www.npmjs.com/package/@basketry/typescript-express) | Generate routers for Express JS servers |
+| [`@basketry/typescript`](https://github.com/basketry/typescript) | [![main](https://img.shields.io/npm/v/@basketry/typescript)](https://www.npmjs.com/package/@basketry/typescript) | Generate interfaces, types, and enums in Typescript |
+| [`@basketry/typescript-validators`](https://github.com/basketry/typescript-validators) | [![main](https://img.shields.io/npm/v/@basketry/typescript-validators)](https://www.npmjs.com/package/@basketry/typescript-validators) | Generate validation methods |
+| [`@basketry/typescript-auth`](https://github.com/basketry/typescript-auth) | [![main](https://img.shields.io/npm/v/@basketry/typescript-auth)](https://www.npmjs.com/package/@basketry/typescript-auth) | Generate code to enforce security definitions |
+| [`@basketry/typescript-http-client`](https://github.com/basketry/typescript-http-client) | [![main](https://img.shields.io/npm/v/@basketry/typescript-http-client)](https://www.npmjs.com/package/@basketry/typescript-http-client) | Generate an HTTP client for use in Javascript/Typescript applications. |
+| [`@basketry/express`](https://github.com/basketry/express) | [![main](https://img.shields.io/npm/v/@basketry/express)](https://www.npmjs.com/package/@basketry/express) | Generate routers for Express JS servers |
+
+#### Ruby/Sorbet
+
+| Component | Version | Description |
+| --- | --- | --- |
+| [`@basketry/sorbet`](https://github.com/basketry/sorbet) | [![main](https://img.shields.io/npm/v/@basketry/sorbet)](https://www.npmjs.com/package/@basketry/sorbet) | Generate interfaces, types, and enums in Sorbet |
+| [`@basketry/sorbet-validators`](https://github.com/basketry/sorbet-validators) | [![main](https://img.shields.io/npm/v/@basketry/sorbet-validators)](https://www.npmjs.com/package/@basketry/sorbet-validators) | Generate validation methods |
 
 ## Tools
 
