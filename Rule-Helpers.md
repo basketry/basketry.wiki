@@ -121,7 +121,7 @@ interface MethodRuleContext {
   service: Service;
   interface: Interface;
   method: Method;
-  httpMethod?: MethodSpec;
+  httpMethod?: HttpMethod;
   sourcePath: string;
   options: any;
 }
@@ -159,7 +159,7 @@ If your rule does not find a violation, then return `undefined` and the result w
 interface HttpPathRuleContext {
   service: Service;
   interface: Interface;
-  httpPath: PathSpec;
+  httpPath: HttpPath;
   sourcePath: string;
   options: any;
 }
@@ -198,9 +198,9 @@ interface ParameterRuleContext {
   service: Service;
   interface: Interface;
   method: Method;
-  httpMethod?: MethodSpec;
+  httpMethod?: HttpMethod;
   parameter: Parameter;
-  httpParameter?: ParameterSpec;
+  httpParameter?: HttpParameter;
   sourcePath: string;
   options: any;
 }
