@@ -4,7 +4,31 @@ But when you do need to build a new rule, here are some design principles to kee
 
 ## Export a default rule function
 
-// TODO
+A Basketry rule is any function that conforms to the `Rule` type. This function is exposed as the default export of the module.
+
+```ts
+type Rule = (service: Service, sourcePath: string, options?: any) => Violation[];
+```
+
+- `service` - the Intermediate Representation of the service
+- `sourcePath` - the path to the original source file
+- `options` - an optional object containing optional settings for this rule
+
+Example rule:
+
+```ts
+import { Rule, Violation } from 'basketry';
+
+const customRule: Rule = (service, sourcePath, options) => {
+  const violations: Violation[] = [];
+
+  // TODO: implement rule logic here
+
+  return violations;
+}
+
+export default customRule;
+```
 
 ## API design guidelines, not software design patterns
 
