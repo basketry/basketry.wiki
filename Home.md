@@ -22,6 +22,7 @@ Basketry is the pluggable, service-oriented code-generation pipeline for any lan
 | Component | Version | Description |
 | --- | --- | --- |
 | [`@basketry/swagger-2`](https://github.com/basketry/swagger-2) | [![master](https://img.shields.io/npm/v/@basketry/swagger-2)](https://www.npmjs.com/package/@basketry/swagger-2) | Parser for [Swagger/OpenAPI](https://swagger.io/specification/v2/) 2 docs. |
+| [`@basketry/json-schema`](https://github.com/basketry/json-schema) | [![master](https://img.shields.io/npm/v/@basketry/json-schema)](https://www.npmjs.com/package/@basketry/json-schema) | Parser for [JSON Schema](https://json-schema.org/) docs. |
 
 ### Rules
 
