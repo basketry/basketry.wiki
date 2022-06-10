@@ -183,4 +183,4 @@ We can pass options to rules to modify their behavior in certain ways:
 }
 ```
 
-Now, all of the “description” violations are reported as warnings instead of errors. Various rules allow different options, so check out the [Basketry Rules](https://medium.com/r/?url=https%3A%2F%2Fgithub.com%2Fbasketry%2Frules) for the full set of available rules and their respective options.
+Now, all of the “description” violations are reported as warnings instead of errors. Various rules allow different options, so check out the [Basketry Rules](https://github.com/basketry/rules#readme) for the full set of available rules and their respective options.
