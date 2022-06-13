@@ -48,6 +48,7 @@ Basketry is the pluggable, service-oriented code-generation pipeline for any lan
 | --- | --- | --- |
 | [`@basketry/sorbet`](https://github.com/basketry/sorbet) | [![main](https://img.shields.io/npm/v/@basketry/sorbet)](https://www.npmjs.com/package/@basketry/sorbet) | Generate interfaces, types, and enums in Sorbet |
 | [`@basketry/sorbet-validators`](https://github.com/basketry/sorbet-validators) | [![main](https://img.shields.io/npm/v/@basketry/sorbet-validators)](https://www.npmjs.com/package/@basketry/sorbet-validators) | Generate validation methods |
+| [`@basketry/rails`](https://github.com/basketry/rails) | [![main](https://img.shields.io/npm/v/@basketry/rails)](https://www.npmjs.com/package/@basketry/rails) | Generate Rails routes and controllers |
 
 ## Tools
 
