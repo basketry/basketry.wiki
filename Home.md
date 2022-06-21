@@ -8,7 +8,7 @@ Basketry is the pluggable, service-oriented code-generation pipeline for any lan
 * [Getting started with Basketry](https://github.com/basketry/basketry/wiki/Getting-started-with-Basketry)
 * [Building custom Rules](https://github.com/basketry/basketry/wiki/Building-custom-Rules)
 * [Building a new Generator](https://github.com/basketry/basketry/wiki/Building-a-new-Generator)
-* [Guide: Web API in Rails](https://github.com/basketry/basketry/wiki/Guide:-Web-API-in-Rails)
+* [Guide: Web APIs in Rails](https://github.com/basketry/basketry/wiki/Guide:-Web-APIs-in-Rails)
 
 ## Documentation
 
