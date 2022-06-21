@@ -24,6 +24,7 @@ Basketry is the pluggable, service-oriented code-generation pipeline for any lan
 | --- | --- | --- |
 | [`@basketry/swagger-2`](https://github.com/basketry/swagger-2) | [![master](https://img.shields.io/npm/v/@basketry/swagger-2)](https://www.npmjs.com/package/@basketry/swagger-2) | Parser for [Swagger/OpenAPI](https://swagger.io/specification/v2/) 2 docs. |
 | [`@basketry/json-schema`](https://github.com/basketry/json-schema) | [![master](https://img.shields.io/npm/v/@basketry/json-schema)](https://www.npmjs.com/package/@basketry/json-schema) | Parser for [JSON Schema](https://json-schema.org/) docs. |
+| [`@basketry/ir/lib/parser`](https://github.com/basketry/ir) | [![master](https://img.shields.io/npm/v/@basketry/ir)](https://www.npmjs.com/package/@basketry/ir) | Parse raw IR |
 
 ### Rules
 
@@ -51,6 +52,12 @@ Basketry is the pluggable, service-oriented code-generation pipeline for any lan
 | [`@basketry/sorbet-validators`](https://github.com/basketry/sorbet-validators) | [![main](https://img.shields.io/npm/v/@basketry/sorbet-validators)](https://www.npmjs.com/package/@basketry/sorbet-validators) | Generate validation methods |
 | [`@basketry/sorbet-http-client`](https://github.com/basketry/http-client) | [![main](https://img.shields.io/npm/v/@basketry/sorbet-http-client)](https://www.npmjs.com/package/@basketry/sorbet-http-client) | Generate an HTTP client for use in Ruby/Sorbet applications. |
 | [`@basketry/rails`](https://github.com/basketry/rails) | [![main](https://img.shields.io/npm/v/@basketry/rails)](https://www.npmjs.com/package/@basketry/rails) | Generate Rails routes and controllers |
+
+#### Other
+
+| Component | Version | Description |
+| --- | --- | --- |
+| [`@basketry/ir/lib/generator`](https://github.com/basketry/ir) | [![main](https://img.shields.io/npm/v/@basketry/ir)](https://www.npmjs.com/package/@basketry/ir) | Write raw IR to a file |
 
 ## Tools
 
