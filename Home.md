@@ -30,7 +30,8 @@ Basketry is the pluggable, service-oriented code-generation pipeline for any lan
 
 | Component | Version | Description |
 | --- | --- | --- |
-| [`@basketry/rules`](https://github.com/basketry/rules) | [![master](https://img.shields.io/npm/v/@basketry/rules)](https://www.npmjs.com/package/@basketry/rules) | Common rules for building pipelines. |
+| [`@basketry/rules`](https://github.com/basketry/rules) | [![main](https://img.shields.io/npm/v/@basketry/rules)](https://www.npmjs.com/package/@basketry/rules) | Common rules for building pipelines. |
+| [`@basketry/graphql/lib/rules`](https://github.com/basketry/graphql) | [![main](https://img.shields.io/npm/v/@basketry/graphql)](https://www.npmjs.com/package/@basketry/graphql) | Rules for defining relationships within a service. |
 
 ### Generators
 
@@ -58,6 +59,7 @@ Basketry is the pluggable, service-oriented code-generation pipeline for any lan
 | Component | Version | Description |
 | --- | --- | --- |
 | [`@basketry/ir/lib/generator`](https://github.com/basketry/ir) | [![main](https://img.shields.io/npm/v/@basketry/ir)](https://www.npmjs.com/package/@basketry/ir) | Write raw IR to a file |
+| [`@basketry/graphql/lib/generator`](https://github.com/basketry/graphql) | [![main](https://img.shields.io/npm/v/@basketry/graphql)](https://www.npmjs.com/package/@basketry/graphql) | Generate GraphQL schemas |
 
 ## Tools
 
