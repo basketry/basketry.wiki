@@ -65,4 +65,6 @@ Basketry is the pluggable, service-oriented code-generation pipeline for any lan
 
 ## Tools
 
-* [Visual Studio Code extension](https://marketplace.visualstudio.com/items?itemName=stevekonves.basketry-vscode)
+| Component | Version | Description |
+| --- | --- | --- |
+| [Visual Studio Code extension](https://github.com/basketry/vscode) | [![main](https://img.shields.io/visual-studio-marketplace/v/stevekonves.basketry-vscode?label=VS%20Marketplace&logo=visual-studio-code)](https://marketplace.visualstudio.com/items?itemName=stevekonves.basketry-vscode) | View Basketry results directly within your favorite editor! |
