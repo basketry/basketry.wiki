@@ -22,9 +22,10 @@ Basketry is the pluggable, service-oriented code-generation pipeline for any lan
 
 | Component | Version | Description |
 | --- | --- | --- |
-| [`@basketry/swagger-2`](https://github.com/basketry/swagger-2) | [![master](https://img.shields.io/npm/v/@basketry/swagger-2)](https://www.npmjs.com/package/@basketry/swagger-2) | Parser for [Swagger/OpenAPI](https://swagger.io/specification/v2/) 2 docs. |
-| [`@basketry/json-schema`](https://github.com/basketry/json-schema) | [![master](https://img.shields.io/npm/v/@basketry/json-schema)](https://www.npmjs.com/package/@basketry/json-schema) | Parser for [JSON Schema](https://json-schema.org/) docs. |
-| [`@basketry/ir/lib/parser`](https://github.com/basketry/ir) | [![master](https://img.shields.io/npm/v/@basketry/ir)](https://www.npmjs.com/package/@basketry/ir) | Parse raw IR |
+| [`@basketry/swagger-2`](https://github.com/basketry/swagger-2) | [![main](https://img.shields.io/npm/v/@basketry/swagger-2)](https://www.npmjs.com/package/@basketry/swagger-2) | Parser for [Swagger/OpenAPI v2](https://swagger.io/docs/specification/2-0/) docs (JSON and YAML) |
+| [`@basketry/openapi-3`](https://github.com/basketry/openapi-3) | [![main](https://img.shields.io/npm/v/@basketry/openapi-3)](https://www.npmjs.com/package/@basketry/openapi-3) | Parser for [OpenAPI v3](https://swagger.io/docs/specification/) docs (JSON and YAML) |
+| [`@basketry/json-schema`](https://github.com/basketry/json-schema) | [![main](https://img.shields.io/npm/v/@basketry/json-schema)](https://www.npmjs.com/package/@basketry/json-schema) | Parser for [JSON Schema](https://json-schema.org/) docs. |
+| [`@basketry/ir/lib/parser`](https://github.com/basketry/ir) | [![main](https://img.shields.io/npm/v/@basketry/ir)](https://www.npmjs.com/package/@basketry/ir) | Parse raw IR |
 
 ### Rules
 
