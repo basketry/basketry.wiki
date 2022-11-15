@@ -14,6 +14,8 @@ type Rule = (service: Service, sourcePath: string, options?: any) => Violation[]
 - `sourcePath` - the path to the original source file
 - `options` - an optional object containing optional settings for this rule
 
+Note: the `sourcePath` parameter is deprecated and will be removed in an upcoming version; prefer `service.sourcePath` instead.
+
 Example rule:
 
 ```ts
