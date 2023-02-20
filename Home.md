@@ -18,6 +18,10 @@ Basketry is the pluggable, service-oriented code-generation pipeline for any lan
 
 ## Components
 
+### Example Schemas
+
+See: https://github.com/basketry/examples/tree/main/schemas
+
 ### Parsers
 
 | Component | Version | Description |
