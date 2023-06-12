@@ -48,6 +48,7 @@ See: https://github.com/basketry/examples/tree/main/schemas
 | [`@basketry/typescript-validators`](https://github.com/basketry/typescript-validators) | [![main](https://img.shields.io/npm/v/@basketry/typescript-validators)](https://www.npmjs.com/package/@basketry/typescript-validators) | Generate validation methods |
 | [`@basketry/typescript-auth`](https://github.com/basketry/typescript-auth) | [![main](https://img.shields.io/npm/v/@basketry/typescript-auth)](https://www.npmjs.com/package/@basketry/typescript-auth) | Generate code to enforce security definitions |
 | [`@basketry/typescript-http-client`](https://github.com/basketry/typescript-http-client) | [![main](https://img.shields.io/npm/v/@basketry/typescript-http-client)](https://www.npmjs.com/package/@basketry/typescript-http-client) | Generate an HTTP client for use in Typescript applications. |
+| [`@basketry/typescript-docs`](https://github.com/basketry/typescript-docs) | [![main](https://img.shields.io/npm/v/@basketry/typescript-docs)](https://www.npmjs.com/package/@basketry/typescript-docs) | Generate markdown docs |
 | [`@basketry/express`](https://github.com/basketry/express) | [![main](https://img.shields.io/npm/v/@basketry/express)](https://www.npmjs.com/package/@basketry/express) | Generate routers for Express JS servers |
 
 #### Ruby/Sorbet
