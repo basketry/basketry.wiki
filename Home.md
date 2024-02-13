@@ -10,6 +10,16 @@ Basketry is the pluggable, service-oriented code-generation pipeline for any lan
 * [Building a new Generator](https://github.com/basketry/basketry/wiki/Building-a-new-Generator)
 * [Guide: Web APIs in Rails](https://github.com/basketry/basketry/wiki/Guide:-Web-APIs-in-Rails)
 
+## Videos
+
+### Setting up Basketry
+
+[<img src="https://img.youtube.com/vi/yly6hYlpmZY/0.jpg" width="320" alt="Setting up Basketry">](https://www.youtube.com/watch?v=yly6hYlpmZY)
+
+### Using the Basketry Extension for VSCode
+[<img src="https://img.youtube.com/vi/VAjbfELCHtA/0.jpg" width="320" alt="Using the Basketry Extension for VSCode">](https://www.youtube.com/watch?v=VAjbfELCHtA)
+
+
 ## Documentation
 
 * [CLI Usage](https://github.com/basketry/basketry/wiki/CLI-Usage)
